@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "dynamic-crafting-display",
+  "version": "1.0.0",
+  "name": "Dynamic Crafting Output Display",
+  "description": "Displays the total crafting output based on all input items in the crafting grid.",
+  "authors": [
+    "offroad_"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/dynamic-crafting-display/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.offroad.dynamiccrafting.DynamicCraftingMod"
+    ]
+  },
+  "mixins": [
+    "dynamic-crafting-display.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}
